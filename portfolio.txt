@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gayathri | Neon Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #050505;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    header h2 {
+      color: #0ff;
+      text-shadow: 0 0 12px #0ff;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 25px;
+      color: #0ff;
+      text-decoration: none;
+      font-weight: 600;
+      text-shadow: 0 0 10px #0ff;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 20px #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+      flex-direction: column;
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      background: url('https://i.postimg.cc/BvpZ7m2b/user.png');
+      background-size: cover;
+      border-radius: 50%;
+      border: 3px solid #0ff;
+      box-shadow: 0 0 25px #0ff;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      color: #0ff;
+      text-shadow: 0 0 20px #0ff;
+    }
+
+    .subtitle {
+      font-size: 22px;
+      margin-top: 10px;
+      color: #ccc;
+    }
+
+    .btn-start {
+      margin-top: 25px;
+      padding: 12px 30px;
+      font-size: 18px;
+      border: none;
+      background: #0ff;
+      color: #000;
+      border-radius: 10px;
+      cursor: pointer;
+      box-shadow: 0 0 15px #0ff, inset 0 0 10px #0ff;
+    }
+
+    .btn-start:hover {
+      background: #fff;
+      box-shadow: 0 0 20px #fff;
+    }
+
+    /* Section Card */
+    section {
+      margin: 50px;
+      padding: 30px;
+      border: 2px solid #0ff;
+      border-radius: 15px;
+      box-shadow: 0 0 25px #0ff, inset 0 0 20px #0ff;
+    }
+
+    h3 {
+      font-size: 32px;
+      color: #0ff;
+      margin-bottom: 15px;
+      text-shadow: 0 0 15px #0ff;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 18px;
+    }
+
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .skill-box {
+      flex: 1;
+      min-width: 150px;
+      padding: 15px;
+      border: 1px solid #0ff;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 0 10px #0ff;
+    }
+
+    /* Projects */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      padding: 20px;
+      border: 1px solid #0ff;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #0ff;
+      text-align: center;
+    }
+
+    /* Contact */
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      background: #000;
+      border: 1px solid #0ff;
+      color: #0ff;
+      border-radius: 8px;
+      outline: none;
+      box-shadow: 0 0 12px #0ff;
+    }
+
+    button.submit {
+      padding: 12px 25px;
+      background: #0ff;
+      color: #000;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 0 12px #0ff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h2>Gayathri</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="profile-img"></div>
+    <h1>Hello, I'm Gayathri</h1>
+    <p class="subtitle">Creative Web Developer | Neon UI Designer</p>
+    <button class="btn-start" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+      Explore Portfolio
+    </button>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <h3>About Me</h3>
+    <p>
+      I am a passionate web developer who loves futuristic neon UI, clean design,
+      animations, and modern interactive websites. I enjoy building creative user
+      experiences using HTML, CSS, JavaScript, and UI effects.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h3>My Skills</h3>
+    <div class="skills">
+      <div class="skill-box">HTML</div>
+      <div class="skill-box">CSS / Bootstrap</div>
+      <div class="skill-box">JavaScript</div>
+      <div class="skill-box">Python</div>
+      <div class="skill-box">PHP</div>
+      <div class="skill-box">SQL Database</div>
+      <div class="skill-box">UI Design</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h3>Projects</h3>
+    <div class="project-grid">
+      <div class="project">Neon Portfolio Website</div>
+      <div class="project">Animated Login Page</div>
+      <div class="project">JS Calculator</div>
+      <div class="project">Glow Button UI Pack</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h3>Contact Me</h3>
+    <p>Email: yourname@gmail.com</p>
+
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email Address">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button class="submit">Send Message</button>
+  </section>
+
+</body>
+</html>
